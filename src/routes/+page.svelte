@@ -19,17 +19,17 @@ This is your page!
   const relatedStories = [
     {
       headline:
-        "How America's top news organizations escape rigid publishing systems to design beautiful data-driven stories on deadline.",
-      href: 'https://palewi.re/docs/coding-the-news/',
+        "The Case of the Disappearing Bucatini",
+      href: 'https://longreads.com/2021/01/01/big-pasta-mystery-disappearing-bucatini-noodle/',
     },
     {
       headline:
-        'How to install, configure and use Visual Studio Code, GitHub and Copilot',
-      href: 'https://palewi.re/docs/coding-the-news/scripts/week-1/',
+        'Amelia's portfolio',
+      href: 'https://byameliawu.wordpress.com/',
     },
     {
-      headline: 'How to publish a website with Node.JS and GitHub Actions',
-      href: 'https://palewi.re/docs/coding-the-news/scripts/week-2/',
+      headline: 'The most recent article I wrote',
+      href: 'https://www.paloaltoonline.com/outdoor-recreation/2026/07/15/meet-the-silicon-valley-club-where-amateur-astronomers-come-to-nerd-out-over-the-night-sky/',
     },
   ];
 </script>
