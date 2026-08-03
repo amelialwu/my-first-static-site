@@ -11,9 +11,9 @@ This is your page!
   import RelatedLinks from '$lib/components/Article/RelatedLinks.svelte';
 
   // Article metadata
-  let headline = 'Become a force for good. Join our next class.';
-  let byline = 'NYCity News Service';
-  let pubDate = '2026-01-31';
+  let headline = 'Breaking News: This is my first static site!';
+  let byline = 'Amelia Wu';
+  let pubDate = '2026-08-03';
 
   // Related stories
   const relatedStories = [
